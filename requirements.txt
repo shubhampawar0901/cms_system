@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+aiomysql
+pydantic
+pydantic-settings
+python-dotenv
+aiomysql          # NEW: Async MySQL driver
+asyncio           # NEW: Async support (built-in but explicit)
